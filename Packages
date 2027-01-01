@@ -18,6 +18,26 @@ Name: 凉城充放电
 SileoDepiction: https://qq641233722-commits.github.io/liangcheng-repo/depictions/com.liangcheng.chargestats.json
 Icon: https://qq641233722-commits.github.io/liangcheng-repo/CydiaIcon.png
 
+Package: com.liangcheng.chargestats
+Version: 1.5.6
+Architecture: iphoneos-arm64
+Maintainer: 凉城
+Depends: firmware (>= 15.0), mobilesubstrate
+Conflicts: com.xie.chargestats
+Replaces: com.xie.chargestats
+Filename: debs/com.liangcheng.chargestats_1.5.6_iphoneos-arm64.deb
+Size: 126702
+MD5sum: 17f4c8e430d966a20fa632c13351ee67
+SHA1: cc39e7549b530853eb75f63b852fadc1c4325667
+SHA256: 6b58d4e8d7c459902f57b55f069583a364011f5d17f8960861ef9e9c71f8818f
+Section: Tweaks
+Description: 凉城出品：锁屏亮屏时间、充电电流与预计充满、充放电记录、熄屏时间、前台 App 耗电参考、电池健康。作者：凉城
+Tag: role::tweak
+Author: 凉城
+Name: 凉城充放电
+SileoDepiction: https://qq641233722-commits.github.io/liangcheng-repo/depictions/com.liangcheng.chargestats.json
+Icon: https://qq641233722-commits.github.io/liangcheng-repo/CydiaIcon.png
+
 Package: com.liangcheng.vesper
 Version: 1.2.2
 Architecture: iphoneos-arm64e
