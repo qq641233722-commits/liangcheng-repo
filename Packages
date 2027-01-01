@@ -19,17 +19,17 @@ SileoDepiction: https://qq641233722-commits.github.io/liangcheng-repo/depictions
 Icon: https://qq641233722-commits.github.io/liangcheng-repo/CydiaIcon.png
 
 Package: com.liangcheng.vesper
-Version: 1.1.8
+Version: 1.1.9
 Architecture: iphoneos-arm64e
 Maintainer: 凉城
 Depends: firmware (>= 15.0), mobilesubstrate
 Conflicts: com.liangcheng.smallwindow
 Replaces: com.liangcheng.smallwindow
-Filename: debs/com.liangcheng.vesper_1.1.8_iphoneos-arm64e.deb
-Size: 158290
-MD5sum: 6419442bd6d7b1ebbddd5293d910fafd
-SHA1: 17ab02286e3fd56747bc7d2fb75d90e8fe049c5a
-SHA256: 3bd5a3b0cf1b9dd60bec84c14bfc5d99538866abd6a062b81ce4ec96f5367f21
+Filename: debs/com.liangcheng.vesper_1.1.9_iphoneos-arm64e.deb
+Size: 158514
+MD5sum: 13383e8ffecd5a4958ec681bf9a2fed4
+SHA1: 76bdc448f65f575b1d905599cae3d08b2e919fbc
+SHA256: 17fa7b446d01abf7ec013829d2c0d09160c12f7d8f33cf3ccc920052de80e591
 Section: Tweaks
 Description: Vesper by Liangcheng. Elegant floating window: swipe from bottom corners, drag, resize, hide to the side.
 Tag: role::tweak
