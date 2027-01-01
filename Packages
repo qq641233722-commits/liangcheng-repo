@@ -1,15 +1,15 @@
 Package: com.liangcheng.chargestats
-Version: 1.5.5
+Version: 1.5.6
 Architecture: iphoneos-arm64e
 Maintainer: 凉城
 Depends: firmware (>= 15.0), mobilesubstrate
 Conflicts: com.xie.chargestats
 Replaces: com.xie.chargestats
-Filename: debs/com.liangcheng.chargestats_1.5.5_iphoneos-arm64e.deb
-Size: 124966
-MD5sum: c19a1a1ab868e89f1c469beead3b907c
-SHA1: 469d1e676ef5527005acb2ded2314af6e2262bcf
-SHA256: 90481d525b8636f15c09ead691dfa8a73d0216fd66a6534b8e46d7158037f493
+Filename: debs/com.liangcheng.chargestats_1.5.6_iphoneos-arm64e.deb
+Size: 126230
+MD5sum: 154eea883966ceb7deeab34ed1095e04
+SHA1: 100dfcdb4690f6e9df0384df3a36997a1d3a540f
+SHA256: 079199a1c3c4f47763a7b6b3541c1f94b2699980beb50846e7fd7bb3cda7c39e
 Section: Tweaks
 Description: 凉城出品：锁屏亮屏时间、充电电流与预计充满、充放电记录、熄屏时间、前台 App 耗电参考、电池健康。作者：凉城
 Tag: role::tweak
