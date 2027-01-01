@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>凉城源 · LiangCheng Repo</title>
+<style>
+  body{background:#0a0a0a;color:#fff;font-family:-apple-system,"PingFang SC",sans-serif;
+       margin:0;padding:40px 20px;text-align:center}
+  .card{max-width:520px;margin:0 auto;border:2px solid #00e676;border-radius:24px;padding:36px 24px}
+  img{width:120px;height:120px;border-radius:26px}
+  h1{margin:16px 0 4px;font-size:34px}
+  .sub{color:#00e676;letter-spacing:3px;font-size:13px}
+  p{color:#bbb;line-height:1.7}
+  a.btn{display:inline-block;margin-top:18px;background:#00e676;color:#000;font-weight:700;
+        padding:13px 30px;border-radius:999px;text-decoration:none}
+  code{display:block;margin-top:18px;color:#888;word-break:break-all;font-size:13px}
+</style>
+</head>
+<body>
+<div class="card">
+  <img src="CydiaIcon.png" alt="凉城源">
+  <h1>凉城源</h1>
+  <div class="sub">LIANGCHENG REPO</div>
+  <p>凉城出品的越狱插件源。<br>首发插件：凉城充放电</p>
+  <a class="btn" id="add" href="#">添加到 Sileo</a>
+  <code id="url"></code>
+</div>
+<script>
+  var base = location.href.replace(/index\.html$/, '');
+  document.getElementById('url').textContent = base;
+  document.getElementById('add').href =
+    'sileo://source/' + base;
+</script>
+</body>
+</html>

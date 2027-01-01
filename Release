@@ -1,0 +1,8 @@
+Origin: 凉城源
+Label: 凉城源
+Suite: stable
+Version: 1.0
+Codename: liangcheng
+Architectures: iphoneos-arm64e iphoneos-arm
+Components: main
+Description: 凉城出品的越狱插件源

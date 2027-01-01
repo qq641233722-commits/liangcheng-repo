@@ -1,0 +1,39 @@
+Package: com.liangcheng.chargestats
+Version: 1.5.5
+Architecture: iphoneos-arm64e
+Maintainer: 凉城
+Depends: firmware (>= 15.0), mobilesubstrate
+Conflicts: com.xie.chargestats
+Replaces: com.xie.chargestats
+Filename: debs/com.liangcheng.chargestats_1.5.5_iphoneos-arm64e.deb
+Size: 124966
+MD5sum: c19a1a1ab868e89f1c469beead3b907c
+SHA1: 469d1e676ef5527005acb2ded2314af6e2262bcf
+SHA256: 90481d525b8636f15c09ead691dfa8a73d0216fd66a6534b8e46d7158037f493
+Section: Tweaks
+Description: 凉城出品：锁屏亮屏时间、充电电流与预计充满、充放电记录、熄屏时间、前台 App 耗电参考、电池健康。作者：凉城
+Tag: role::tweak
+Author: 凉城
+Name: 凉城充放电
+SileoDepiction: https://qq641233722-commits.github.io/liangcheng-repo/depictions/com.liangcheng.chargestats.json
+Icon: https://qq641233722-commits.github.io/liangcheng-repo/CydiaIcon.png
+
+Package: com.liangcheng.vesper
+Version: 1.1.3
+Architecture: iphoneos-arm64e
+Maintainer: 凉城
+Depends: firmware (>= 15.0), mobilesubstrate
+Conflicts: com.liangcheng.smallwindow
+Replaces: com.liangcheng.smallwindow
+Filename: debs/com.liangcheng.vesper_1.1.3_iphoneos-arm64e.deb
+Size: 153724
+MD5sum: 85eddec19d406370c91889b43ec61033
+SHA1: cd34b264473c89760d2926e1771bdbd1b53f4d67
+SHA256: 3e2c2c432d5f859ad6083aacb2adab18ea843c557b496e8e6c253d9f7bd7363c
+Section: Tweaks
+Description: Vesper by Liangcheng. Elegant floating window: swipe from bottom corners, drag, resize, pull down for fullscreen, hide to the side.
+Tag: role::tweak
+Author: 凉城
+Name: Vesper 小窗
+SileoDepiction: https://qq641233722-commits.github.io/liangcheng-repo/depictions/com.liangcheng.vesper.json
+Icon: https://qq641233722-commits.github.io/liangcheng-repo/CydiaIcon.png
