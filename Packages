@@ -39,17 +39,17 @@ SileoDepiction: https://qq641233722-commits.github.io/liangcheng-repo/depictions
 Icon: https://qq641233722-commits.github.io/liangcheng-repo/CydiaIcon.png
 
 Package: com.liangcheng.vesper
-Version: 1.2.2
+Version: 1.6.3
 Architecture: iphoneos-arm64e
 Maintainer: 凉城
 Depends: firmware (>= 15.0), mobilesubstrate
 Conflicts: com.liangcheng.smallwindow
 Replaces: com.liangcheng.smallwindow
-Filename: debs/com.liangcheng.vesper_1.2.2_iphoneos-arm64e.deb
-Size: 159296
-MD5sum: b0d50ece1d75100be9d768d7ad289376
-SHA1: f5c869a10275727f51e9015f74ddcb6864bda042
-SHA256: 4796a4b665ea35317e40a1fb84bc5bf15261f172018883c3bdc8857f47c9fc59
+Filename: debs/com.liangcheng.vesper_1.6.3_iphoneos-arm64e.deb
+Size: 180072
+MD5sum: 89cf8cd21fb614f3b35490f20afe1d34
+SHA1: b1c1b46defa5eb17926a43a3cab21d30d65ebf53
+SHA256: 2a738a096ea9237e8251a52e76cb38a7a710c4092710abae8b58dfc4cb6d05f8
 Section: Tweaks
 Description: 凉城出品：左下角或右下角划出小窗，拖动、缩放、侧边隐藏，点击空白处退出。作者：凉城
 Tag: role::tweak
