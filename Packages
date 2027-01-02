@@ -1,40 +1,40 @@
 Package: com.liangcheng.chargestats
-Version: 1.5.6
-Architecture: iphoneos-arm64e
-Maintainer: 凉城
-Depends: firmware (>= 15.0), mobilesubstrate
-Conflicts: com.xie.chargestats
-Replaces: com.xie.chargestats
-Filename: debs/com.liangcheng.chargestats_1.5.6_iphoneos-arm64e.deb
-Size: 126230
-MD5sum: 154eea883966ceb7deeab34ed1095e04
-SHA1: 100dfcdb4690f6e9df0384df3a36997a1d3a540f
-SHA256: 079199a1c3c4f47763a7b6b3541c1f94b2699980beb50846e7fd7bb3cda7c39e
-Section: Tweaks
-Description: 凉城出品：锁屏亮屏时间、充电电流与预计充满、充放电记录、熄屏时间、前台 App 耗电参考、电池健康。作者：凉城
-Tag: role::tweak
-Author: 凉城
-Name: 凉城充放电
-SileoDepiction: https://qq641233722-commits.github.io/liangcheng-repo/depictions/com.liangcheng.chargestats.json
-Icon: https://qq641233722-commits.github.io/liangcheng-repo/CydiaIcon.png
-
-Package: com.liangcheng.chargestats
-Version: 1.5.6
+Version: 1.7.3
 Architecture: iphoneos-arm64
 Maintainer: 凉城
 Depends: firmware (>= 15.0), mobilesubstrate
 Conflicts: com.xie.chargestats
 Replaces: com.xie.chargestats
-Filename: debs/com.liangcheng.chargestats_1.5.6_iphoneos-arm64.deb
-Size: 126702
-MD5sum: 17f4c8e430d966a20fa632c13351ee67
-SHA1: cc39e7549b530853eb75f63b852fadc1c4325667
-SHA256: 6b58d4e8d7c459902f57b55f069583a364011f5d17f8960861ef9e9c71f8818f
+Filename: debs/com.liangcheng.chargestats_1.7.3_iphoneos-arm64.deb
+Size: 381350
+MD5sum: 47c70e590dfefef165350a04923a557a
+SHA1: 9d92d991abc53219b5d2ac75548805f98886b14c
+SHA256: a9d59528c7aa0cabfe04431f198556fb6c577859361017d2b500e368c80e6dd5
 Section: Tweaks
-Description: 凉城出品：锁屏亮屏时间、充电电流与预计充满、充放电记录、熄屏时间、前台 App 耗电参考、电池健康。作者：凉城
+Description: 电量哨兵——凉城出品，电量与续航：锁屏亮屏时间、充电电流与预计充满、充放电记录、熄屏时间、前台 App 耗电参考、电池健康。作者：凉城
 Tag: role::tweak
 Author: 凉城
-Name: 凉城充放电
+Name: 电量哨兵
+SileoDepiction: https://qq641233722-commits.github.io/liangcheng-repo/depictions/com.liangcheng.chargestats.json
+Icon: https://qq641233722-commits.github.io/liangcheng-repo/CydiaIcon.png
+
+Package: com.liangcheng.chargestats
+Version: 1.7.3
+Architecture: iphoneos-arm64e
+Maintainer: 凉城
+Depends: firmware (>= 15.0), mobilesubstrate
+Conflicts: com.xie.chargestats
+Replaces: com.xie.chargestats
+Filename: debs/com.liangcheng.chargestats_1.7.3_iphoneos-arm64e.deb
+Size: 381266
+MD5sum: fc09427502ab07a58eb265b16ebd61f2
+SHA1: f93375ebd55d72ec0c9b9d593df99343c2ace53a
+SHA256: f90f2320cd1d37890ddae86b723c1c5f8db319ca6528b87f51a8d6e8fe86948f
+Section: Tweaks
+Description: 电量哨兵——凉城出品，电量与续航：锁屏亮屏时间、充电电流与预计充满、充放电记录、熄屏时间、前台 App 耗电参考、电池健康。作者：凉城
+Tag: role::tweak
+Author: 凉城
+Name: 电量哨兵
 SileoDepiction: https://qq641233722-commits.github.io/liangcheng-repo/depictions/com.liangcheng.chargestats.json
 Icon: https://qq641233722-commits.github.io/liangcheng-repo/CydiaIcon.png
 
