@@ -1,0 +1,63 @@
+{
+  "class": "DepictionTabView",
+  "headerImage": "",
+  "minVersion": "0.1",
+  "tintColor": "#0A84FF",
+  "tabs": [
+    {
+      "tabname": "详情",
+      "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "Vesper 小窗",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "作者：凉城 · 悬浮小窗，随划随开",
+          "useBottomMargin": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**凉城出品。**\n\n- 左下角或右下角向内划，呼出小窗面板\n- 面板 App 自选（最多 12 个），可搜索、拖动排序\n- 真实 App 画面，可直接操作\n- 拖动小窗、拖角缩放，记住上次位置和大小\n- 分屏比例可选：原始 / 16:9 / 4:3 / 5:3 / 其他（可自输）\n- 侧边隐藏，只露窄把手\n- 点击小窗外任意空白处退出\n- 右上角按钮放大\n- 设置里有启用开关与 Dock 栏隐形开关",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "text": "1.6.3",
+          "title": "版本"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "text": "iOS 15.0+ · RootHide",
+          "title": "兼容"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "text": "凉城",
+          "title": "作者"
+        }
+      ]
+    },
+    {
+      "tabname": "更新日志",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.6.3",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "拖角缩放触摸区放大、完全透明，更好抓；底角划出门槛保持原样。大小窗画面完整显示。",
+          "useSpacing": true
+        }
+      ]
+    }
+  ]
+}
