@@ -9,7 +9,7 @@
       "views": [
         {
           "class": "DepictionHeaderView",
-          "title": "凉城充放电",
+          "title": "电量哨兵",
           "useBoldText": true,
           "useBottomMargin": false
         },
@@ -20,7 +20,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "**凉城出品。**\n\n- 锁屏平时只显示今日亮屏时间\n- 充电中显示电流、预计充满时间与已充入容量\n- 充放电记录\n- App 耗电排行（全部 / 商店 / 巨魔 / 越狱插件 / 系统）\n- 电池健康度\n- 设置页有总开关「启用凉城充放电」与注销按钮\n- 浅蓝卡片风，跟随系统日夜模式",
+          "markdown": "**凉城出品。**\n\n- 锁屏平时只显示今日亮屏时间\n- 充电中显示电流、预计充满时间与已充入容量\n- 充放电记录\n- App 耗电排行（全部 / 商店 / 巨魔 / 越狱插件 / 系统，默认前 10，点 App 看后台驻留）\n- 电池健康度\n- 设置页有总开关「启用电量哨兵」与注销按钮\n- 浅蓝卡片风，跟随系统日夜模式",
           "useSpacing": true
         },
         {
@@ -28,7 +28,7 @@
         },
         {
           "class": "DepictionTableTextView",
-          "text": "1.5.6",
+          "text": "1.7.3",
           "title": "版本"
         },
         {
@@ -48,7 +48,7 @@
       "views": [
         {
           "class": "DepictionSubheaderView",
-          "title": "1.5.6",
+          "title": "1.7.3",
           "useBoldText": true,
           "useBottomMargin": false
         },
