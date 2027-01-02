@@ -51,7 +51,7 @@ MD5sum: b0d50ece1d75100be9d768d7ad289376
 SHA1: f5c869a10275727f51e9015f74ddcb6864bda042
 SHA256: 4796a4b665ea35317e40a1fb84bc5bf15261f172018883c3bdc8857f47c9fc59
 Section: Tweaks
-Description: Vesper by Liangcheng. Elegant floating window: swipe from bottom corners, drag, resize, hide to the side.
+Description: 凉城出品：左下角或右下角划出小窗，拖动、缩放、侧边隐藏，点击空白处退出。作者：凉城
 Tag: role::tweak
 Author: 凉城
 Name: Vesper 小窗
